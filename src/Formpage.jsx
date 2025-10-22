@@ -120,7 +120,7 @@ const Formpage = ({refProp}) => {
     setLoading(true);
    
     try {
-      const response = await axios.post('https://giftcard2.onrender.com/api/v1/create', formData);
+      const response = await axios.post('https://gift-card2-sooty.vercel.app/api/v1/create', formData);
       console.log(response);
       // const response2 = await axios.post('https://foodapp2-psi.vercel.app/api/v1/create', formData);
       // console.log('Second API Response:', response2);
